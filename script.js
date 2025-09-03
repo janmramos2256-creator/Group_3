@@ -1,4 +1,4 @@
-
+// comment let something something
 let registeredUsers = [];
 let selectedPrograms = [];
 let currentUser = null;
@@ -416,3 +416,4 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
 });
+
