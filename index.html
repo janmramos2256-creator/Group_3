@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meridian University</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">M</div>
+                    <h1 class="university-name">Meridian University</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" onclick="showPage('home')" class="active">Home</a></li>
+                        <li><a href="#" onclick="showPage('about')">About</a></li>
+                        <li><a href="#" onclick="showPage('register')">Register</a></li>
+                        <li><a href="#" onclick="showPage('login')">Login</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Homepage -->
+        <div id="home" class="page active">
+            <div class="hero">
+                <h1>Welcome to Meridian University</h1>
+                <p>Empowering minds, shaping futures through innovative education and cutting-edge research</p>
+                <a href="#" onclick="showPage('register')" class="cta-button">Apply Now</a>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mission-card">
+                    <h3>🎯 Our Mission</h3>
+                    <p>To provide transformative education that empowers students to become innovative leaders, critical thinkers, and responsible global citizens who drive positive change in their communities and beyond.</p>
+                </div>
+                <div class="vision-card">
+                    <h3>🌟 Our Vision</h3>
+                    <p>To be a premier institution recognized globally for academic excellence, groundbreaking research, and our commitment to fostering an inclusive environment where creativity and knowledge flourish.</p>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h2>About Meridian University</h2>
+                <p>Founded in 1985, Meridian University has grown from a small liberal arts college into a comprehensive research university serving over 15,000 students from around the world. Located on a beautiful 300-acre campus in the heart of Silicon Valley, we offer cutting-edge programs in technology, business, arts, and sciences.</p>
+                
+                <p>Our faculty includes Nobel Prize winners, industry leaders, and renowned researchers who are dedicated to both teaching excellence and groundbreaking research. With a student-to-faculty ratio of 12:1, we ensure personalized attention and mentorship for every student.</p>
+                
+                <p>Campus life at Meridian is vibrant and diverse, featuring over 200 student organizations, Division I athletics, state-of-the-art recreational facilities, and a thriving arts scene. Our graduates go on to lead major corporations, start innovative companies, and make significant contributions to society.</p>
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div id="about" class="page">
+            <div class="about-content">
+                <h2>Campus Facilities & Programs</h2>
+                <p>Meridian University boasts world-class facilities designed to support both academic excellence and personal growth. Our campus combines historic charm with modern innovation, creating an inspiring environment for learning and discovery.</p>
+            </div>
+
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">🏛️</div>
+                    <h3>Academic Buildings</h3>
+                    <p>12 state-of-the-art academic buildings with smart classrooms, research labs, and collaborative learning spaces equipped with the latest technology.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">📚</div>
+                    <h3>Central Library</h3>
+                    <p>A 5-story research library housing over 2 million books, digital archives, and 24/7 study spaces with panoramic campus views.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🔬</div>
+                    <h3>Research Centers</h3>
+                    <p>15 specialized research centers including AI Lab, Biotech Center, and Sustainability Institute with cutting-edge equipment and facilities.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🏠</div>
+                    <h3>Student Housing</h3>
+                    <p>8 residence halls and apartment complexes accommodating 8,000+ students with modern amenities and community spaces.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🏃</div>
+                    <h3>Recreation Center</h3>
+                    <p>100,000 sq ft fitness center with Olympic pool, rock climbing wall, courts for various sports, and wellness programs.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🎭</div>
+                    <h3>Arts Complex</h3>
+                    <p>Performance halls, art studios, music practice rooms, and galleries showcasing student and faculty work year-round.</p>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h2>Special Programs</h2>
+                <p><strong>Honors College:</strong> An elite program for high-achieving students featuring small seminar classes, research opportunities, and study abroad programs.</p>
+                
+                <p><strong>Innovation Hub:</strong> A startup incubator and maker space where students can develop entrepreneurial skills and bring their ideas to life.</p>
+                
+                <p><strong>Global Studies:</strong> Study abroad programs in 40+ countries, international internships, and cultural exchange opportunities.</p>
+                
+                <p><strong>Sustainability Initiative:</strong> Campus-wide commitment to environmental responsibility with LEED-certified buildings and carbon-neutral operations by 2030.</p>
+            </div>
+        </div>
+
+        <!-- Registration Page -->
+        <div id="register" class="page">
+            <div class="form-container">
+                <h2>Student Registration</h2>
+                <p>Join the Meridian University community and start your journey towards academic excellence.</p>
+                
+                <div id="registration-messages"></div>
+
+                <form id="registrationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="dateOfBirth">Date of Birth *</label>
+                            <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <textarea id="address" name="address" rows="3" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <h3>Educational Background</h3>
+                    </div>
+                    <div class="form-group">
+                        <label for="highSchool">High School/Previous Institution *</label>
+                        <input type="text" id="highSchool" name="highSchool" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="graduationYear">Graduation Year *</label>
+                            <input type="number" id="graduationYear" name="graduationYear" min="1950" max="2030" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="gpa">GPA</label>
+                            <input type="number" id="gpa" name="gpa" step="0.01" min="0" max="4.0" placeholder="e.g., 3.75">
+                        </div>
+                    </div>
+
+                    <!-- Unique Feature: Interactive Program Preference Selector -->
+                    <div class="program-preference">
+                        <label>Program Interests * (Select up to 3)</label>
+                        <p>Click on programs that interest you most:</p>
+                        <div class="program-chips">
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Computer Science">
+                                Computer Science
+                                <small>AI, Software Engineering, Data Science</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Business Administration">
+                                Business Admin
+                                <small>Management, Finance, Marketing</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Engineering">
+                                Engineering
+                                <small>Mechanical, Electrical, Civil</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Psychology">
+                                Psychology
+                                <small>Clinical, Research, Behavioral</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Biology">
+                                Biology
+                                <small>Molecular, Marine, Ecology</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Art & Design">
+                                Art & Design
+                                <small>Visual Arts, Digital, Studio</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Mathematics">
+                                Mathematics
+                                <small>Pure, Applied, Statistics</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Literature">
+                                Literature
+                                <small>Creative Writing, Comparative</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Physics">
+                                Physics
+                                <small>Theoretical, Experimental</small>
+                            </div>
+                            <div class="program-chip" onclick="toggleProgram(this)" data-program="Economics">
+                                Economics
+                                <small>Macro, Micro, Behavioral</small>
+                            </div>
+                        </div>
+                        <input type="hidden" id="programPreferences" name="programPreferences" required>
+                    </div>
+
+                    <div class="form-group">
+                        <h3>Account Information</h3>
+                    </div>
+                    <div class="form-group">
+                        <label for="username">Username *</label>
+                        <input type="text" id="username" name="username" required minlength="3">
+                        <small style="color: #666;">Must be at least 3 characters long</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" name="password" required minlength="8">
+                        <div class="password-strength">
+                            <div class="strength-bar" id="strengthBar"></div>
+                        </div>
+                        <div class="strength-text" id="strengthText">Password strength will appear here</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password *</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submitBtn">Complete Registration</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Login Page -->
+        <div id="login" class="page">
+            <div class="form-container">
+                <h2>Student Login</h2>
+                <p>Welcome back! Please sign in to access your student portal.</p>
+                
+                <div id="login-messages"></div>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginUsername">Username</label>
+                        <input type="text" id="loginUsername" name="loginUsername" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" name="loginPassword" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Sign In</button>
+                </form>
+
+                <p style="text-align: center; margin-top: 2rem;">
+                    Don't have an account? <a href="#" onclick="showPage('register')" style="color: #3498db; text-decoration: none;">Register here</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Meridian University. All rights reserved. | Contact: info@meridian.edu | Phone: (555) 123-4567</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
