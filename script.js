@@ -1,4 +1,4 @@
-// Global variables for state management
+
 let registeredUsers = [];
 let selectedPrograms = [];
 let currentUser = null;
@@ -414,4 +414,5 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     }
+
 });
